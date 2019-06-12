@@ -1,3 +1,5 @@
+# Welcome To IG Class Documentation Page
+
 If You Want To Use IG Class You Need To Do That:
 
 `import kms`
@@ -6,9 +8,9 @@ If You Want To Use IG Class You Need To Do That:
 
 `tar.address="Your Target"`
 
-**You Shouldn't Write http:// In Your Address**
-
 `tar.[Your Command]`
+
+### _The Important Thing : You Shouldn't Write http:// In Your Address_
 
 For Commands Right Down There:
 
