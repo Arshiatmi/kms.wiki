@@ -11,7 +11,7 @@ If You Want To Use IG Class You Need To Do That:
 You Can See Commands Right Down There:
 
 **get_all(tag_name)** : It Will Give You An Array That Contains All Of A Tag In A Website. For Example If You Write 
-`a.get_all("<a>")` It Will Give You An Array That Contains All Page Links.
+`a.get_all("a")` It Will Give You An Array That Contains All Page Links.
 
 **get_title()** : Gives You Title Of Page As An String.
 
