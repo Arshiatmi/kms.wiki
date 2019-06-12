@@ -28,7 +28,7 @@ For Commands Right Down There:
 
 **page_links()** : Gives You All Links And Hidden Links As An String.
 
-**ping()** : Common Ping.
+**ping()** : Common Ping That You Will Get Result As An String.
 
 **reverse_ip_lookup()** : Gives You A Result Of Reverse Ip Lookups.
 
