@@ -12,7 +12,7 @@ If You Want To Use IG Class You Need To Do That:
 
 ### _The Important Thing : You Shouldn't Write http:// In Your Address_
 
-For Commands Right Down There:
+You Can See Commands Right Down There:
 
 **a_records()** : Returns An String That Contains All Of A Records.
 
