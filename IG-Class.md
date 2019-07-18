@@ -43,3 +43,5 @@ You Can See Commands Right Down There:
 **whois()** : whois Result As An String.
 
 **zone_transfer()** : Transfer Of Name Servers.
+
+**get_ip()** : Get Ip Of Target Address.
