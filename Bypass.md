@@ -9,4 +9,4 @@ If You Want To Use Other Parts You Need To Do That:
 
 You Can See Commands Right Down There:
 
-**xss_reflected_bypass(String)** : It Will Give You An Array Contains 2 Or 3 Way To Bypass Reflected XSS.
+**xss_reflected_bypass(String)** : It Will Give You An Array Contains 2 Or 3 Bypassed String Of Reflected XSS Method.
