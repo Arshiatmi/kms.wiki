@@ -6,7 +6,7 @@ If You Want To Use IG Class You Need To Do That:
 
 `tar = kms.Inspector("target")`
 
-`a.[Your Command]`
+`tar.[Your Command]`
 
 You Can See Commands Right Down There:
 
@@ -19,6 +19,6 @@ You Can See Commands Right Down There:
 
 **get_html_childs()** : Returns An Array Of HTML Childs.
 
-get_text(tag) : If You Want To Remove All Codes And Get Just The Text You Can Use It. If Website Have More Than One It Will Returns You First One.
+* get_text(tag) : If You Want To Remove All Codes And Get Just The Text You Can Use It. If Website Have More Than One It Will Returns You First One.
 
 **css_selector(string)** : Get Some Tag Into Another Tag. For Example If You Write `div a` It Will Gives You All Links That Exists In A DIV Tag.
